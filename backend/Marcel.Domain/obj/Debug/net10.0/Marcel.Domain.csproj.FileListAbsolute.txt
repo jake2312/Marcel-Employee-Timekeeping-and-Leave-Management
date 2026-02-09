@@ -1,0 +1,11 @@
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\bin\Debug\net10.0\Marcel.Domain.deps.json
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\bin\Debug\net10.0\Marcel.Domain.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\bin\Debug\net10.0\Marcel.Domain.pdb
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\Marcel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\Marcel.Domain.AssemblyInfoInputs.cache
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\Marcel.Domain.AssemblyInfo.cs
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\Marcel.Domain.csproj.CoreCompileInputs.cache
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\Marcel.Domain.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\refint\Marcel.Domain.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\Marcel.Domain.pdb
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Domain\obj\Debug\net10.0\ref\Marcel.Domain.dll

@@ -1,0 +1,42 @@
+.timekeeping-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.action-form {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0.75rem;
+}
+
+.notes-field {
+  width: 100%;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin: 0.5rem 0;
+}
+
+.session-state {
+  margin-top: 0.25rem;
+  color: #0f766e;
+  font-weight: 500;
+}
+
+.history-table {
+  width: 100%;
+}
+
+.center-loader {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+}
+
+@media (max-width: 850px) {
+  .action-form {
+    grid-template-columns: 1fr;
+  }
+}

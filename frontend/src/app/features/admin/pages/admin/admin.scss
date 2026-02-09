@@ -1,0 +1,46 @@
+.tab-layout {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.form-grid.short {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.table {
+  width: 100%;
+}
+
+.center-loader {
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 1200px) {
+  .form-grid,
+  .form-grid.short {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .form-grid,
+  .form-grid.short {
+    grid-template-columns: 1fr;
+  }
+}

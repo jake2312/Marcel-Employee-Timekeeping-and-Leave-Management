@@ -1,0 +1,15 @@
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.csproj.AssemblyReference.cache
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.AssemblyInfoInputs.cache
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.AssemblyInfo.cs
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.csproj.CoreCompileInputs.cache
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\bin\Debug\net10.0\Marcel.Application.deps.json
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\bin\Debug\net10.0\Marcel.Application.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\bin\Debug\net10.0\Marcel.Application.pdb
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\bin\Debug\net10.0\Marcel.Domain.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\bin\Debug\net10.0\Marcel.Domain.pdb
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.A.05C712CB.Up2Date
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\refint\Marcel.Application.dll
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\Marcel.Application.pdb
+C:\Users\latus\Downloads\Personal Projects\Marcel - Timekeeping and Leave Management\backend\Marcel.Application\obj\Debug\net10.0\ref\Marcel.Application.dll

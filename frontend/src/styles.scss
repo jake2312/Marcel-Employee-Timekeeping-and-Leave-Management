@@ -1,0 +1,49 @@
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+$primary: mat.m2-define-palette(mat.$m2-blue-palette, 700);
+$accent: mat.m2-define-palette(mat.$m2-cyan-palette, 600);
+$warn: mat.m2-define-palette(mat.$m2-red-palette, 600);
+
+$theme: mat.m2-define-light-theme((
+  color: (
+    primary: $primary,
+    accent: $accent,
+    warn: $warn
+  ),
+  typography: mat.m2-define-typography-config(
+    $font-family: 'Segoe UI, Inter, sans-serif'
+  )
+));
+
+@include mat.all-component-themes($theme);
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Segoe UI', Inter, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.snackbar-success {
+  --mdc-snackbar-container-color: #14532d;
+  --mat-mdc-snack-bar-button-color: #dcfce7;
+  --mdc-snackbar-supporting-text-color: #dcfce7;
+}
+
+.snackbar-error {
+  --mdc-snackbar-container-color: #7f1d1d;
+  --mat-mdc-snack-bar-button-color: #fee2e2;
+  --mdc-snackbar-supporting-text-color: #fee2e2;
+}
+
+mat-card {
+  border-radius: 12px !important;
+}

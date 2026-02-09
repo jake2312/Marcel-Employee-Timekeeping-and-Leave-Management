@@ -1,0 +1,479 @@
+2026-02-09 21:14:39.345 +08:00 [INF] Executed DbCommand (71ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-02-09 21:14:39.536 +08:00 [INF] Executed DbCommand (46ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-02-09 21:14:39.546 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-02-09 21:14:39.556 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-02-09 21:14:39.610 +08:00 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-02-09 21:14:39.666 +08:00 [INF] No migrations were applied. The database is already up to date.
+2026-02-09 21:14:40.586 +08:00 [INF] Executed DbCommand (42ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-02-09 21:14:40.753 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-02-09 21:14:40.767 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-02-09 21:14:41.195 +08:00 [INF] Executed DbCommand (45ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-02-09 21:14:41.527 +08:00 [INF] Executed DbCommand (22ms) [Parameters=[@__seed_Code_0='?' (Size = 20)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Departments] AS [d]
+        WHERE [d].[Code] = @__seed_Code_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:41.543 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__seed_Code_0='?' (Size = 20)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Departments] AS [d]
+        WHERE [d].[Code] = @__seed_Code_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:41.688 +08:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[Id], [d].[Code], [d].[CreatedAtUtc], [d].[IsActive], [d].[Name], [d].[UpdatedAtUtc]
+FROM [Departments] AS [d]
+2026-02-09 21:14:41.780 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__seed_Name_0='?' (Size = 120)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[Name] = @__seed_Name_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:41.791 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__seed_Name_0='?' (Size = 120)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[Name] = @__seed_Name_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:41.855 +08:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAtUtc], [s].[EndTime], [s].[GracePeriodMinutes], [s].[IsActive], [s].[Name], [s].[RequiredMinutes], [s].[StartTime], [s].[UpdatedAtUtc]
+FROM [Shifts] AS [s]
+2026-02-09 21:14:41.963 +08:00 [INF] Executed DbCommand (6ms) [Parameters=[@__seed_Code_0='?' (Size = 20)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveTypes] AS [l]
+        WHERE [l].[Code] = @__seed_Code_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:41.975 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__seed_Code_0='?' (Size = 20)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveTypes] AS [l]
+        WHERE [l].[Code] = @__seed_Code_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:41.987 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__seed_Code_0='?' (Size = 20)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveTypes] AS [l]
+        WHERE [l].[Code] = @__seed_Code_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:42.081 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [l].[Id], [l].[Code], [l].[CreatedAtUtc], [l].[DefaultAllocationDays], [l].[IsActive], [l].[Name], [l].[UpdatedAtUtc]
+FROM [LeaveTypes] AS [l]
+2026-02-09 21:14:42.194 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:42.570 +08:00 [INF] Executed DbCommand (9ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:42.606 +08:00 [INF] Executed DbCommand (10ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:42.787 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:42.802 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:42.820 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:42.829 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:42.836 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:42.853 +08:00 [INF] Executed DbCommand (10ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:42.867 +08:00 [INF] Executed DbCommand (9ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:42.878 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:42.894 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:42.902 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:42.932 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:42.961 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:42.993 +08:00 [INF] Executed DbCommand (12ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:43.037 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:43.092 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:43.108 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:43.134 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:43.144 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:43.159 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:43.173 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:43.223 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:43.234 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:43.249 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:43.294 +08:00 [INF] Executed DbCommand (17ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:43.491 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-09 21:14:43.536 +08:00 [INF] Executed DbCommand (16ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-09 21:14:43.977 +08:00 [INF] Executed DbCommand (13ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [e].[Id], [e].[CreatedAtUtc], [e].[DateHiredUtc], [e].[DepartmentId], [e].[Email], [e].[EmployeeCode], [e].[EmploymentStatus], [e].[FirstName], [e].[LastName], [e].[ShiftId], [e].[SupervisorId], [e].[UpdatedAtUtc], [e].[UserId]
+FROM [Employees] AS [e]
+WHERE [e].[UserId] = @__user_Id_0
+2026-02-09 21:14:44.296 +08:00 [INF] Executed DbCommand (9ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:44.327 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:44.377 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:44.576 +08:00 [INF] Executed DbCommand (21ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:44.660 +08:00 [INF] Executed DbCommand (6ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:44.669 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.251 +08:00 [INF] Executed DbCommand (20ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.259 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.286 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.309 +08:00 [INF] Executed DbCommand (6ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.500 +08:00 [INF] Executed DbCommand (13ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.523 +08:00 [INF] Executed DbCommand (13ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.538 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.554 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.585 +08:00 [INF] Executed DbCommand (13ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.602 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.620 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.638 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.658 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.688 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.733 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.822 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:45.899 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:46.103 +08:00 [INF] Executed DbCommand (19ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:47.655 +08:00 [INF] Executed DbCommand (18ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:48.221 +08:00 [INF] Executed DbCommand (33ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:48.490 +08:00 [INF] Executed DbCommand (23ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:48.739 +08:00 [INF] Executed DbCommand (69ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:49.322 +08:00 [INF] Executed DbCommand (25ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:49.565 +08:00 [INF] Executed DbCommand (20ms) [Parameters=[@__8__locals2_employee_Id_0='?' (DbType = Guid), @__leaveType_Id_1='?' (DbType = Guid), @__8__locals1_year_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveBalances] AS [l]
+        WHERE [l].[EmployeeId] = @__8__locals2_employee_Id_0 AND [l].[LeaveTypeId] = @__leaveType_Id_1 AND [l].[Year] = @__8__locals1_year_2) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:50.063 +08:00 [INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceSessions] AS [a]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:50.165 +08:00 [INF] Executed DbCommand (36ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [LeaveRequests] AS [l]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-02-09 21:14:50.368 +08:00 [INF] Database seeding completed.

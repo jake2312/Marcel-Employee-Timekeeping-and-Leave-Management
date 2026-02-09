@@ -1,0 +1,38 @@
+<div class="login-page">
+  <mat-card class="login-card">
+    <div class="login-header">
+      <h1>Marcel</h1>
+      <p>Employee Timekeeping & Leave Portal</p>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="submit()" class="login-form">
+      <mat-form-field appearance="outline">
+        <mat-label>Email</mat-label>
+        <input matInput type="email" formControlName="email" autocomplete="username" />
+        @if (form.controls.email.touched && form.controls.email.invalid) {
+          <mat-error>Enter a valid email.</mat-error>
+        }
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" formControlName="password" autocomplete="current-password" />
+        @if (form.controls.password.touched && form.controls.password.invalid) {
+          <mat-error>Password is required (minimum 8 characters).</mat-error>
+        }
+      </mat-form-field>
+
+      <button mat-flat-button color="primary" type="submit" [disabled]="loading">
+        @if (loading) {
+          Signing in...
+        } @else {
+          Sign In
+        }
+      </button>
+    </form>
+
+    <div class="hint-block">
+      <strong>Demo:</strong> <code>marcel.admin&#64;demo.local</code> / <code>Passw0rd!</code>
+    </div>
+  </mat-card>
+</div>

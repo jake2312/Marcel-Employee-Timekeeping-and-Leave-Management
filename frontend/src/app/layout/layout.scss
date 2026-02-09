@@ -1,0 +1,69 @@
+.shell-container {
+  min-height: 100vh;
+}
+
+.shell-sidenav {
+  width: 260px;
+  background: linear-gradient(180deg, #0f172a 0%, #1f2937 100%);
+  color: #f8fafc;
+  border-right: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.brand-block {
+  padding: 1.5rem 1rem 1rem;
+}
+
+.brand-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.brand-subtitle {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.active-link {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 0.5rem;
+}
+
+.shell-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.toolbar-title {
+  margin-left: 0.5rem;
+  font-weight: 600;
+}
+
+.toolbar-spacer {
+  flex: 1;
+}
+
+.profile-name {
+  margin-right: 1rem;
+  font-weight: 500;
+}
+
+.shell-content {
+  padding: 1rem;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  min-height: calc(100vh - 64px);
+}
+
+@media (max-width: 900px) {
+  .shell-sidenav {
+    width: 220px;
+  }
+
+  .profile-name {
+    display: none;
+  }
+}

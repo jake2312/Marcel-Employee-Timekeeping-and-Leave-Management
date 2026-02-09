@@ -1,0 +1,191 @@
+<mat-card *ngIf="!loading; else loadingTpl">
+  <mat-card-title>Admin Console</mat-card-title>
+  <mat-card-content>
+    <mat-tab-group>
+      <mat-tab label="Employees">
+        <div class="tab-layout">
+          <form class="form-grid" [formGroup]="employeeForm" (ngSubmit)="saveEmployee()">
+            <mat-form-field appearance="outline"><mat-label>Code</mat-label><input matInput formControlName="employeeCode" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>First Name</mat-label><input matInput formControlName="firstName" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Last Name</mat-label><input matInput formControlName="lastName" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Email</mat-label><input matInput formControlName="email" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Password</mat-label><input matInput formControlName="password" type="password" /></mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <mat-label>Department</mat-label>
+              <mat-select formControlName="departmentId">
+                @for (department of departments; track department.id) {
+                  <mat-option [value]="department.id">{{ department.name }}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <mat-label>Supervisor</mat-label>
+              <mat-select formControlName="supervisorId">
+                <mat-option value="">None</mat-option>
+                @for (employee of employees; track employee.id) {
+                  <mat-option [value]="employee.id">{{ employee.firstName }} {{ employee.lastName }}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <mat-label>Shift</mat-label>
+              <mat-select formControlName="shiftId">
+                <mat-option value="">None</mat-option>
+                @for (shift of shifts; track shift.id) {
+                  <mat-option [value]="shift.id">{{ shift.name }}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <mat-label>Employment Status</mat-label>
+              <mat-select formControlName="employmentStatus">
+                <mat-option [value]="1">Active</mat-option>
+                <mat-option [value]="2">On Leave</mat-option>
+                <mat-option [value]="3">Suspended</mat-option>
+                <mat-option [value]="4">Inactive</mat-option>
+              </mat-select>
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <mat-label>Roles</mat-label>
+              <mat-select formControlName="roles" multiple>
+                @for (role of roleOptions; track role) {
+                  <mat-option [value]="role">{{ role }}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+
+            <div class="form-actions">
+              <button mat-flat-button color="primary" type="submit">{{ employeeEditId ? 'Update' : 'Create' }} Employee</button>
+              <button mat-stroked-button type="button" (click)="resetEmployeeForm()">Reset</button>
+            </div>
+          </form>
+
+          <table mat-table [dataSource]="employees" class="table">
+            <ng-container matColumnDef="name">
+              <th mat-header-cell *matHeaderCellDef>Name</th>
+              <td mat-cell *matCellDef="let row">{{ row.firstName }} {{ row.lastName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="code">
+              <th mat-header-cell *matHeaderCellDef>Code</th>
+              <td mat-cell *matCellDef="let row">{{ row.employeeCode }}</td>
+            </ng-container>
+            <ng-container matColumnDef="dept">
+              <th mat-header-cell *matHeaderCellDef>Department</th>
+              <td mat-cell *matCellDef="let row">{{ row.departmentName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="actions">
+              <th mat-header-cell *matHeaderCellDef>Actions</th>
+              <td mat-cell *matCellDef="let row">
+                <button mat-button color="primary" (click)="editEmployee(row)">Edit</button>
+                <button mat-button color="warn" (click)="deactivateEmployee(row)">Deactivate</button>
+              </td>
+            </ng-container>
+
+            <tr mat-header-row *matHeaderRowDef="['name', 'code', 'dept', 'actions']"></tr>
+            <tr mat-row *matRowDef="let row; columns: ['name', 'code', 'dept', 'actions']"></tr>
+          </table>
+        </div>
+      </mat-tab>
+
+      <mat-tab label="Departments">
+        <div class="tab-layout">
+          <form class="form-grid short" [formGroup]="departmentForm" (ngSubmit)="saveDepartment()">
+            <mat-form-field appearance="outline"><mat-label>Name</mat-label><input matInput formControlName="name" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Code</mat-label><input matInput formControlName="code" /></mat-form-field>
+            <mat-checkbox formControlName="isActive">Active</mat-checkbox>
+            <div class="form-actions">
+              <button mat-flat-button color="primary" type="submit">{{ departmentEditId ? 'Update' : 'Create' }} Department</button>
+              <button mat-stroked-button type="button" (click)="resetDepartmentForm()">Reset</button>
+            </div>
+          </form>
+
+          <table mat-table [dataSource]="departments" class="table">
+            <ng-container matColumnDef="name"><th mat-header-cell *matHeaderCellDef>Name</th><td mat-cell *matCellDef="let row">{{ row.name }}</td></ng-container>
+            <ng-container matColumnDef="code"><th mat-header-cell *matHeaderCellDef>Code</th><td mat-cell *matCellDef="let row">{{ row.code }}</td></ng-container>
+            <ng-container matColumnDef="active"><th mat-header-cell *matHeaderCellDef>Active</th><td mat-cell *matCellDef="let row">{{ row.isActive ? 'Yes' : 'No' }}</td></ng-container>
+            <ng-container matColumnDef="actions">
+              <th mat-header-cell *matHeaderCellDef>Actions</th>
+              <td mat-cell *matCellDef="let row">
+                <button mat-button color="primary" (click)="editDepartment(row)">Edit</button>
+                <button mat-button color="warn" (click)="deleteDepartment(row)">Delete</button>
+              </td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="['name', 'code', 'active', 'actions']"></tr>
+            <tr mat-row *matRowDef="let row; columns: ['name', 'code', 'active', 'actions']"></tr>
+          </table>
+        </div>
+      </mat-tab>
+
+      <mat-tab label="Shifts">
+        <div class="tab-layout">
+          <form class="form-grid" [formGroup]="shiftForm" (ngSubmit)="saveShift()">
+            <mat-form-field appearance="outline"><mat-label>Name</mat-label><input matInput formControlName="name" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Start</mat-label><input matInput type="time" formControlName="startTime" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>End</mat-label><input matInput type="time" formControlName="endTime" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Grace (mins)</mat-label><input matInput type="number" formControlName="gracePeriodMinutes" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Required (mins)</mat-label><input matInput type="number" formControlName="requiredMinutes" /></mat-form-field>
+            <mat-checkbox formControlName="isActive">Active</mat-checkbox>
+            <div class="form-actions">
+              <button mat-flat-button color="primary" type="submit">{{ shiftEditId ? 'Update' : 'Create' }} Shift</button>
+              <button mat-stroked-button type="button" (click)="resetShiftForm()">Reset</button>
+            </div>
+          </form>
+
+          <table mat-table [dataSource]="shifts" class="table">
+            <ng-container matColumnDef="name"><th mat-header-cell *matHeaderCellDef>Name</th><td mat-cell *matCellDef="let row">{{ row.name }}</td></ng-container>
+            <ng-container matColumnDef="time"><th mat-header-cell *matHeaderCellDef>Schedule</th><td mat-cell *matCellDef="let row">{{ row.startTime }} - {{ row.endTime }}</td></ng-container>
+            <ng-container matColumnDef="required"><th mat-header-cell *matHeaderCellDef>Required</th><td mat-cell *matCellDef="let row">{{ row.requiredMinutes }}</td></ng-container>
+            <ng-container matColumnDef="actions">
+              <th mat-header-cell *matHeaderCellDef>Actions</th>
+              <td mat-cell *matCellDef="let row">
+                <button mat-button color="primary" (click)="editShift(row)">Edit</button>
+                <button mat-button color="warn" (click)="deleteShift(row)">Delete</button>
+              </td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="['name', 'time', 'required', 'actions']"></tr>
+            <tr mat-row *matRowDef="let row; columns: ['name', 'time', 'required', 'actions']"></tr>
+          </table>
+        </div>
+      </mat-tab>
+
+      <mat-tab label="Leave Types">
+        <div class="tab-layout">
+          <form class="form-grid short" [formGroup]="leaveTypeForm" (ngSubmit)="saveLeaveType()">
+            <mat-form-field appearance="outline"><mat-label>Name</mat-label><input matInput formControlName="name" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Code</mat-label><input matInput formControlName="code" /></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Default Days</mat-label><input matInput type="number" formControlName="defaultAllocationDays" /></mat-form-field>
+            <mat-checkbox formControlName="isActive">Active</mat-checkbox>
+            <div class="form-actions">
+              <button mat-flat-button color="primary" type="submit">{{ leaveTypeEditId ? 'Update' : 'Create' }} Leave Type</button>
+              <button mat-stroked-button type="button" (click)="resetLeaveTypeForm()">Reset</button>
+            </div>
+          </form>
+
+          <table mat-table [dataSource]="leaveTypes" class="table">
+            <ng-container matColumnDef="name"><th mat-header-cell *matHeaderCellDef>Name</th><td mat-cell *matCellDef="let row">{{ row.name }}</td></ng-container>
+            <ng-container matColumnDef="code"><th mat-header-cell *matHeaderCellDef>Code</th><td mat-cell *matCellDef="let row">{{ row.code }}</td></ng-container>
+            <ng-container matColumnDef="default"><th mat-header-cell *matHeaderCellDef>Default Days</th><td mat-cell *matCellDef="let row">{{ row.defaultAllocationDays }}</td></ng-container>
+            <ng-container matColumnDef="actions">
+              <th mat-header-cell *matHeaderCellDef>Actions</th>
+              <td mat-cell *matCellDef="let row">
+                <button mat-button color="primary" (click)="editLeaveType(row)">Edit</button>
+                <button mat-button color="warn" (click)="deleteLeaveType(row)">Delete</button>
+              </td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="['name', 'code', 'default', 'actions']"></tr>
+            <tr mat-row *matRowDef="let row; columns: ['name', 'code', 'default', 'actions']"></tr>
+          </table>
+        </div>
+      </mat-tab>
+    </mat-tab-group>
+  </mat-card-content>
+</mat-card>
+
+<ng-template #loadingTpl>
+  <div class="center-loader"><mat-spinner diameter="42"></mat-spinner></div>
+</ng-template>

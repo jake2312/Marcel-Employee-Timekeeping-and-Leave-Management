@@ -1,0 +1,84 @@
+<div class="dashboard-grid" *ngIf="!loading; else loadingTpl">
+  <mat-card class="metric-card">
+    <mat-card-title>Today's Status</mat-card-title>
+    <mat-card-content>
+      <div class="metric-value" [class.online]="isClockedIn">
+        {{ isClockedIn ? 'Clocked In' : 'Clocked Out' }}
+      </div>
+      <p>Late/Undertime is finalized after completed sessions.</p>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="metric-card">
+    <mat-card-title>Worked Hours Today</mat-card-title>
+    <mat-card-content>
+      <div class="metric-value">{{ workedHoursText }} hrs</div>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="metric-card">
+    <mat-card-title>Top Leave Balances</mat-card-title>
+    <mat-card-content>
+      @for (balance of balances; track balance.leaveTypeId) {
+        <div class="balance-row">
+          <span>{{ balance.leaveTypeName }}</span>
+          <strong>{{ balance.remainingDays }}</strong>
+        </div>
+      }
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="table-card">
+    <mat-card-title>Recent Attendance</mat-card-title>
+    <mat-card-content>
+      <table class="simple-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Clock In</th>
+            <th>Clock Out</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (session of recentSessions; track session.id) {
+            <tr>
+              <td>{{ session.workDate }}</td>
+              <td>{{ session.clockInUtc | date: 'shortTime' }}</td>
+              <td>{{ session.clockOutUtc ? (session.clockOutUtc | date: 'shortTime') : 'Open' }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card class="table-card">
+    <mat-card-title>Recent Leave Requests</mat-card-title>
+    <mat-card-content>
+      <table class="simple-table">
+        <thead>
+          <tr>
+            <th>Type</th>
+            <th>Date Range</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (request of recentRequests; track request.id) {
+            <tr>
+              <td>{{ request.leaveTypeName }}</td>
+              <td>{{ request.dateFrom }} - {{ request.dateTo }}</td>
+              <td>{{ request.status }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </mat-card-content>
+  </mat-card>
+</div>
+
+<ng-template #loadingTpl>
+  <div class="center-loader">
+    <mat-spinner diameter="48"></mat-spinner>
+  </div>
+</ng-template>

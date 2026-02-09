@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "JMICFpljahI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\latus\\Downloads\\Personal Projects\\Marcel - Timekeeping and Leave Management\\backend\\Marcel.Application\\Marcel.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\latus\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\latus\\.nuget\\packages\\fluentvalidation\\11.9.2\\fluentvalidation.11.9.2.nupkg.sha512"
+  ],
+  "logs": []
+}

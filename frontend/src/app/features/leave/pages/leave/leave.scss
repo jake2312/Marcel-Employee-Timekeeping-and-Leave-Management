@@ -1,0 +1,102 @@
+.leave-page {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 1rem;
+}
+
+.left-column,
+.right-column {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.leave-form {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.balance-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.calendar-cell {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.4rem;
+  text-align: center;
+  padding: 0.35rem 0;
+  font-size: 0.85rem;
+}
+
+.calendar-cell.pending {
+  background: #fef9c3;
+  border-color: #f59e0b;
+}
+
+.calendar-cell.approved {
+  background: #dcfce7;
+  border-color: #16a34a;
+}
+
+.calendar-cell.attendance {
+  background: #dbeafe;
+  border-color: #2563eb;
+}
+
+.legend {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+}
+
+.pending-dot,
+.approved-dot,
+.attendance-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.3rem;
+}
+
+.pending-dot {
+  background: #f59e0b;
+}
+
+.approved-dot {
+  background: #16a34a;
+}
+
+.attendance-dot {
+  background: #2563eb;
+}
+
+.leave-table {
+  width: 100%;
+}
+
+.center-loader {
+  min-height: 280px;
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 1200px) {
+  .leave-page {
+    grid-template-columns: 1fr;
+  }
+}
